@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5b8b1ecd9e6b524481e62122375a9b9, type: 3}
+  m_Name: Konglong
+  m_EditorClassIdentifier: 
+  characterID: 2
+  characterName: "\u6050\u9F99"
+  defaultTag: 1
+  element: 1
+  modelPrefab: {fileID: 0}
+  startLevel: 5
+  maxLevel: 100
+  baseMaxHP: 300
+  baseMaxMP: 200
+  attack: 35
+  defense: 24
+  hpGrowth: 20
+  mpGrowth: 6
+  attackGrowth: 5
+  defenseGrowth: 4
+  cardModelLocalPosition: {x: 0, y: 0, z: 0}
+  cardModelLocalEulerAngles: {x: 0, y: 0, z: 0}
+  cardModelLocalScale: {x: 1, y: 1, z: 1}
+  playerBattleLocalPosition: {x: -0, y: -0.1, z: 0.06}
+  playerBattleLocalEulerAngles: {x: 0, y: -118.36, z: 0}
+  playerBattleLocalScale: {x: 1, y: 1, z: 1}
+  enemyBattleLocalPosition: {x: -0.18, y: 0, z: -0}
+  enemyBattleLocalEulerAngles: {x: 0, y: -61.04, z: 0}
+  enemyBattleLocalScale: {x: 1, y: 1, z: 1}
+  defaultEquippedSkills:
+  - {fileID: 11400000, guid: 725c0e91416c03f439f3b4edccd9e29c, type: 2}
+  - {fileID: 11400000, guid: 19b1995613f26dc489d10aef9261c16d, type: 2}
+  - {fileID: 11400000, guid: fbfa9eae88c732f48845d555005f427b, type: 2}
+  - {fileID: 11400000, guid: a94c2a871eaadf44c8d419671448537e, type: 2}
+  skillUnlocks:
+  - level: 1
+    skill: {fileID: 11400000, guid: 725c0e91416c03f439f3b4edccd9e29c, type: 2}
+  - level: 3
+    skill: {fileID: 11400000, guid: 19b1995613f26dc489d10aef9261c16d, type: 2}
+  - level: 5
+    skill: {fileID: 11400000, guid: fbfa9eae88c732f48845d555005f427b, type: 2}
+  - level: 8
+    skill: {fileID: 11400000, guid: a94c2a871eaadf44c8d419671448537e, type: 2}
+  - level: 12
+    skill: {fileID: 11400000, guid: f3175c02c4285f540b4d23efd4223fd4, type: 2}
+  - level: 16
+    skill: {fileID: 11400000, guid: e02574d5b45ff6b43bebc3b048e67059, type: 2}
+  - level: 20
+    skill: {fileID: 11400000, guid: 03bf3f374f4d90944aeb58a241e69940, type: 2}
+  - level: 25
+    skill: {fileID: 11400000, guid: dfe10b4cfbe12864cb4d55cc3b776963, type: 2}
+  description: "\u9AD8\u6210\u957F\u7684\u706B\u7CFB\u6050\u9F99\uFF0C\u62E5\u6709\u5F3A\u653B\u51FB\u548C\u9AD8\u751F\u5B58\u80FD\u529B\u3002"

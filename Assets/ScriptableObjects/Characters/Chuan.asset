@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5b8b1ecd9e6b524481e62122375a9b9, type: 3}
+  m_Name: Chuan
+  m_EditorClassIdentifier: 
+  characterID: 1
+  characterName: "\u6D77\u76D7\u8239"
+  defaultTag: 1
+  element: 3
+  modelPrefab: {fileID: 919132149155446097, guid: 6c7705cfdfa7a7344a8caafe5995d26b, type: 3}
+  startLevel: 2
+  maxLevel: 100
+  baseMaxHP: 200
+  baseMaxMP: 50
+  attack: 10
+  defense: 10
+  hpGrowth: 14
+  mpGrowth: 4
+  attackGrowth: 4
+  defenseGrowth: 2
+  cardModelLocalPosition: {x: 0, y: 0, z: 0}
+  cardModelLocalEulerAngles: {x: 0, y: 0, z: 0}
+  cardModelLocalScale: {x: 1, y: 1, z: 1}
+  playerBattleLocalPosition: {x: 0.05, y: -0.1, z: 0.12}
+  playerBattleLocalEulerAngles: {x: 0, y: -56.39, z: 0}
+  playerBattleLocalScale: {x: 1, y: 1, z: 1}
+  enemyBattleLocalPosition: {x: 0, y: 0, z: -0.02}
+  enemyBattleLocalEulerAngles: {x: -4.51, y: -6.27, z: 0}
+  enemyBattleLocalScale: {x: 1, y: 1, z: 1}
+  defaultEquippedSkills:
+  - {fileID: 11400000, guid: a62ee0426136e454f8a2b84ae7969ffa, type: 2}
+  - {fileID: 11400000, guid: f839ba7595cab6346a76cbf3b515dcf3, type: 2}
+  - {fileID: 11400000, guid: 986d42d87c974e94c81bb6a92331f2d6, type: 2}
+  - {fileID: 11400000, guid: fcd1ea4d9af102f4c99fdfe9c74aea57, type: 2}
+  skillUnlocks:
+  - level: 1
+    skill: {fileID: 11400000, guid: a62ee0426136e454f8a2b84ae7969ffa, type: 2}
+  - level: 3
+    skill: {fileID: 11400000, guid: f839ba7595cab6346a76cbf3b515dcf3, type: 2}
+  - level: 5
+    skill: {fileID: 11400000, guid: 986d42d87c974e94c81bb6a92331f2d6, type: 2}
+  - level: 8
+    skill: {fileID: 11400000, guid: fcd1ea4d9af102f4c99fdfe9c74aea57, type: 2}
+  - level: 12
+    skill: {fileID: 11400000, guid: 3d412e47542aa644984ca633ac1c39b2, type: 2}
+  - level: 16
+    skill: {fileID: 11400000, guid: 9c81a000319bace4ab0338adbee61ccf, type: 2}
+  - level: 20
+    skill: {fileID: 11400000, guid: b2fcd400314a9454095721a51211fd18, type: 2}
+  - level: 25
+    skill: {fileID: 11400000, guid: 90d98372b83a4234ca46f6f9d8ca6bc9, type: 2}
+  description: 

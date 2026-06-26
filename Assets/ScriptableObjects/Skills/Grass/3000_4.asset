@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5f28170db681eda4d96b087cf1a0312b, type: 3}
+  m_Name: 3000_4
+  m_EditorClassIdentifier: 
+  skillID: 3005
+  skillName: "\u85E4\u7532"
+  element: 0
+  kind: 3
+  target: 1
+  mpCost: 12
+  power: 0
+  durationTurns: 2
+  attackBonus: 0
+  defenseBonus: 12
+  damageReduction: 0.3
+  heals: 0
+  ignoreDefense: 0
+  description: Lv.12 Guard
